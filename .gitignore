@@ -10,7 +10,3 @@ dist/
 build/
 .DS_Store
 Thumbs.db
-
-# generated outputs
-plots/*.png
-experiments/results.csv

@@ -1,0 +1,4 @@
+policy,total_time,avg_latency,avg_wait_time,utilization,num_jobs
+round_robin,34.26,13.16,10.08,0.896,50
+least_loaded,34.26,13.16,10.08,0.896,50
+resource_aware,36.33,12.57,9.48,0.845,50
